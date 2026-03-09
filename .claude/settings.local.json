@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__playwright",
+      "Bash(start:*)",
+      "Bash(npm run:*)",
+      "Bash(curl:*)"
+    ],
+    "deny": []
+  }
+}
